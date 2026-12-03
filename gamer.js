@@ -23,7 +23,7 @@ const inputCampaignCode = document.getElementById('campaign-code');
 const selectRRSS = document.getElementById('select-rrss');
 const inputWhatsappPhone = document.getElementById('whatsapp-phone');
 const inputURL = document.getElementById('url-rrss');
-const inputAuthorization = document.getElementById('data-authorization-');
+const inputAuthorization = document.getElementById('data-authorization');
 
 const divRRSS = document.getElementById('div-rrss');
 const divWhatsapp = document.getElementById('div-whatsaap');
